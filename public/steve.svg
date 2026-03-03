@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Background -->
+  <circle cx="60" cy="60" r="60" fill="#2563eb"/>
+
+  <!-- Shirt -->
+  <path d="M0 120 L0 93 Q30 82 47 88 L60 100 L73 88 Q90 82 120 93 L120 120 Z" fill="#1e3a8a"/>
+
+  <!-- Collar -->
+  <polygon points="47,88 60,100 60,87" fill="white"/>
+  <polygon points="73,88 60,100 60,87" fill="white"/>
+
+  <!-- Neck -->
+  <rect x="54" y="79" width="12" height="13" rx="4" fill="#fcd9a0"/>
+
+  <!-- Head -->
+  <circle cx="60" cy="53" r="27" fill="#fcd9a0"/>
+
+  <!-- Hair -->
+  <path d="M33 53 C33 27 87 27 87 53 L87 41 C87 19 33 19 33 41 Z" fill="#1c1917"/>
+
+  <!-- Left ear -->
+  <ellipse cx="33" cy="54" rx="4" ry="5" fill="#fcd9a0"/>
+  <!-- Right ear -->
+  <ellipse cx="87" cy="54" rx="4" ry="5" fill="#fcd9a0"/>
+
+  <!-- Eyebrows -->
+  <path d="M44 41 Q50 38 56 41" stroke="#1c1917" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M64 41 Q70 38 76 41" stroke="#1c1917" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Eye whites -->
+  <ellipse cx="50" cy="50" rx="5.5" ry="5" fill="white"/>
+  <ellipse cx="70" cy="50" rx="5.5" ry="5" fill="white"/>
+
+  <!-- Irises -->
+  <circle cx="50" cy="50" r="3.5" fill="#3b82f6"/>
+  <circle cx="70" cy="50" r="3.5" fill="#3b82f6"/>
+
+  <!-- Pupils -->
+  <circle cx="50" cy="50" r="2" fill="#0f172a"/>
+  <circle cx="70" cy="50" r="2" fill="#0f172a"/>
+
+  <!-- Eye shine -->
+  <circle cx="51.5" cy="48.5" r="1" fill="white"/>
+  <circle cx="71.5" cy="48.5" r="1" fill="white"/>
+
+  <!-- Nose -->
+  <path d="M58 61 Q60 66 62 61" stroke="#d4956a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Smile -->
+  <path d="M50 70 Q60 79 70 70" stroke="#b45309" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Cheeks -->
+  <ellipse cx="41" cy="63" rx="7" ry="4" fill="#f43f5e" opacity="0.15"/>
+  <ellipse cx="79" cy="63" rx="7" ry="4" fill="#f43f5e" opacity="0.15"/>
+</svg>
